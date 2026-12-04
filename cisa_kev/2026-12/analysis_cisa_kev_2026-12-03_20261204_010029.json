@@ -1,0 +1,40 @@
+{
+  "source": "cisa_kev",
+  "analyzed_at": "2026-12-04T01:00:29.285625",
+  "count": 1,
+  "items": [
+    {
+      "intel": {
+        "intel_id": "CVE-2026-87887",
+        "source": "CISA_KEV",
+        "publish_date": "2026-12-03",
+        "title": "[CISA KEV] Acronis Acronis Backup - Acronis Acronis Backup Incorrect Authorization Vulnerability",
+        "intel_type": "101-漏洞訊息",
+        "cve_ids": [
+          "CVE-2026-87887"
+        ],
+        "raw_content": "CVE: CVE-2026-87887\n廠商: Acronis\n產品: Acronis Backup\n漏洞名稱: Acronis Acronis Backup Incorrect Authorization Vulnerability\n說明: Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.\nCISA 要求措施: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\n修補截止日: 2026-12-17\n已知勒索軟體利用: Unknown\n",
+        "reference_urls": [
+          "https://security-advisory.acronis.com/advisories/SEC-12645 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+        ],
+        "attachment_urls": [],
+        "ioc_ips": [],
+        "ioc_hashes": [],
+        "ioc_domains": [],
+        "impact_level": ""
+      },
+      "analysis": {
+        "risk_level": "High",
+        "summary": "Acronis Backup 的 cPanel & WHM 插件與 Plesk 擴充功能存在授權不當漏洞（CVE-2026-87887），可導致敏感資訊外洩。此漏洞已被 CISA 列入已遭利用漏洞清單（KEV），代表已有活躍攻擊風險。",
+        "recommendation": "請 RR40 部門確認公司內部的 Acronis Cyber Backup 12.5 與 15 環境中是否部署或啟用 cPanel & WHM 插件或 Plesk 擴充功能。若有使用，請立即依據 Acronis 官方公告 SEC-12645 更新至安全版本或採取相關緩解措施。",
+        "company_relevance": "M",
+        "affected_assets": [
+          "資訊軟體-備份軟體-Acronis Cyber Backup 12.5",
+          "資訊軟體-備份軟體-Acronis Cyber Backup 15"
+        ],
+        "responsible_unit": "RR40"
+      }
+    }
+  ]
+}
