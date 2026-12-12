@@ -1,0 +1,40 @@
+{
+  "source": "cisa_kev",
+  "analyzed_at": "2026-12-12T01:00:32.038960",
+  "count": 1,
+  "items": [
+    {
+      "intel": {
+        "intel_id": "CVE-2026-140097",
+        "source": "CISA_KEV",
+        "publish_date": "2026-12-11",
+        "title": "[CISA KEV] Vite Vite - Vite Improper Encoding or Escaping of Output Vulnerability",
+        "intel_type": "101-漏洞訊息",
+        "cve_ids": [
+          "CVE-2026-140097"
+        ],
+        "raw_content": "CVE: CVE-2026-140097\n廠商: Vite\n產品: Vite\n漏洞名稱: Vite Improper Encoding or Escaping of Output Vulnerability\n說明: Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.\nCISA 要求措施: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.\n修補截止日: 2026-12-14\n已知勒索軟體利用: Unknown\n",
+        "reference_urls": [
+          "This vulnerability could affect an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+        ],
+        "attachment_urls": [],
+        "ioc_ips": [],
+        "ioc_hashes": [],
+        "ioc_domains": [],
+        "impact_level": ""
+      },
+      "analysis": {
+        "risk_level": "High",
+        "summary": "Vite 存在輸出編碼與跳脫不當漏洞（CVE-2026-140097），遠端攻擊者可透過精心構造的模組識別碼注入並執行任意程式碼（RCE）。此漏洞已列入 CISA KEV 證實已有活躍攻擊利用，對使用 Vite 作為前端建置或開發工具的專案構成重大安全威脅。",
+        "recommendation": "全面盤點前端產品專案與 npm 套件之 package.json 相依元件，確認是否包含受影響的 Vite 版本。若有使用，請立即依據官方安全公告（GHSA-p4f5-76q4-ffq7）更新 Vite 至官方釋出的修補版本；開發環境應限制 Vite dev server 對外網路暴露。",
+        "company_relevance": "M",
+        "affected_assets": [
+          "npm",
+          "產品程式碼"
+        ],
+        "responsible_unit": "RR70"
+      }
+    }
+  ]
+}
